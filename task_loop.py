@@ -94,3 +94,6 @@ while i <= n:
             word = "коров"
     print("на лугу", i, word)
     i += 1
+
+
+#hello world string
